@@ -1,19 +1,19 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "notes": "See the assets to download this version and install.",
-  "pub_date": "2026-11-30T08:54:08.425Z",
+  "pub_date": "2026-12-02T06:14:10.540Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRL3RsMzhLU3RraWxFam9rdUV3SStWMHcxNkxuc0Y0MGFQZW43NStnZjNPYTBlSG5tTlVpOCtwUDEwOThIWm5lWkYwZ2l6YU5vQVVWSmxuYVpwYUxCM000cTdtb25WNHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4ODIwCWZpbGU6QmVDbGV2ZXJfQ0NUVl8xLjMuMV94NjRfZW4tVVMubXNpClZkRU1aekUwaXZ2ZVplVU1Qenh1T2F6U3JCUWNWU2NaZEgzdFBWYlA0cDNub2FNVGs2YklDL3UyaFBoemhyYm1mblYvZE1FREVnQW5jblpHTVI5aUJnPT0K",
-      "url": "https://github.com/Cleverus-AI/BeClever-Dashboard-Release/releases/download/app-v1.3.1/BeClever_CCTV_1.3.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRL3RsMzhLU3RraWxMcUtqVkRxbG9VR0ZoeHgzeHEwTHlySC8rNm9rMGdvQTE3aWM4bEE1TStWbzFSM3NHcDB6cks3ZkNVL0YzUDNSYW10SHRvaVQzSHd0WU5sem9QdlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkyMDE4CWZpbGU6QmVDbGV2ZXJfQ0NUVl8xLjMuMl94NjRfZW4tVVMubXNpCnlVbVA2a29EbC92UG5RK2pBdjUwMHpNMzZ5RnBBU1NHemZEU3FlZVJBQUFoRlB4YlhHY3ZvcmladmZ2dWQ0eUkzUVdIbXF0WEFTSk5lZGJTMmhvQUJnPT0K",
+      "url": "https://github.com/Cleverus-AI/BeClever-Dashboard-Release/releases/download/app-v1.3.2/BeClever_CCTV_1.3.2_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRL3RsMzhLU3RraWxFam9rdUV3SStWMHcxNkxuc0Y0MGFQZW43NStnZjNPYTBlSG5tTlVpOCtwUDEwOThIWm5lWkYwZ2l6YU5vQVVWSmxuYVpwYUxCM000cTdtb25WNHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4ODIwCWZpbGU6QmVDbGV2ZXJfQ0NUVl8xLjMuMV94NjRfZW4tVVMubXNpClZkRU1aekUwaXZ2ZVplVU1Qenh1T2F6U3JCUWNWU2NaZEgzdFBWYlA0cDNub2FNVGs2YklDL3UyaFBoemhyYm1mblYvZE1FREVnQW5jblpHTVI5aUJnPT0K",
-      "url": "https://github.com/Cleverus-AI/BeClever-Dashboard-Release/releases/download/app-v1.3.1/BeClever_CCTV_1.3.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRL3RsMzhLU3RraWxMcUtqVkRxbG9VR0ZoeHgzeHEwTHlySC8rNm9rMGdvQTE3aWM4bEE1TStWbzFSM3NHcDB6cks3ZkNVL0YzUDNSYW10SHRvaVQzSHd0WU5sem9QdlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkyMDE4CWZpbGU6QmVDbGV2ZXJfQ0NUVl8xLjMuMl94NjRfZW4tVVMubXNpCnlVbVA2a29EbC92UG5RK2pBdjUwMHpNMzZ5RnBBU1NHemZEU3FlZVJBQUFoRlB4YlhHY3ZvcmladmZ2dWQ0eUkzUVdIbXF0WEFTSk5lZGJTMmhvQUJnPT0K",
+      "url": "https://github.com/Cleverus-AI/BeClever-Dashboard-Release/releases/download/app-v1.3.2/BeClever_CCTV_1.3.2_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRL3RsMzhLU3RraW9tWVBnVGFxalJsaXB3cHZqdWhpZ05FcjhieHhkOVFjK1NXY2VBWTlQTUYyak9nQy83WUVjVWlzVDV0OVJZNkFRaEkvWEl0MzlleCt5Q2h5THZEU3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4ODIxCWZpbGU6QmVDbGV2ZXJfQ0NUVl8xLjMuMV94NjQtc2V0dXAuZXhlCkRLZmo2N012N3Y5QkZFRVFhQXJmNXZRaEtEYnZvbjFpcWhuRkkyV1p3bVUrb0NGMlY2Sk5kMzM0T0FURWNhRkxsdHZ1RWNnTzZLM05HbVdkQ0ZBRkRRPT0K",
-      "url": "https://github.com/Cleverus-AI/BeClever-Dashboard-Release/releases/download/app-v1.3.1/BeClever_CCTV_1.3.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRL3RsMzhLU3RraWsxbk0raTd5TlZGK08zalpOMk1nQ0lTaXF2ZmNwMURLVEp3djk1UnAzUHlXdmpOWnU3U0NsRFpIUVpJbkFncmlSZis3RUNKRGlNQ2E2Zjc3RXJKblFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkyMDE5CWZpbGU6QmVDbGV2ZXJfQ0NUVl8xLjMuMl94NjQtc2V0dXAuZXhlCk9XYjFhWE9ocjBJRCsrcDU4MTljZUNjTVpjdk1nZGtQNi9qNk0xZXAyQXFuYzRGa1kwRjFvYSs1MnRxOTYxUzVzMUpjVXBkSnJ1L2tENTBHU2p6cEF3PT0K",
+      "url": "https://github.com/Cleverus-AI/BeClever-Dashboard-Release/releases/download/app-v1.3.2/BeClever_CCTV_1.3.2_x64-setup.exe"
     }
   }
 }
